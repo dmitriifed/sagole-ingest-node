@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+financial_data/
+*.zip
+stage4debug/
+writeup/
