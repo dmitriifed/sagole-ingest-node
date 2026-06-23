@@ -1,0 +1,13 @@
+{
+  "18889499": {
+    "catch": false,
+    "conditioned_lenient": true,
+    "conditioned_strict": false,
+    "folders": [
+      "others"
+    ],
+    "homogeneity": 0.1529,
+    "mark": "<= 0.198  null  (below all-Notes floor)",
+    "n": 5
+  }
+}

@@ -145,13 +145,88 @@ similarity signal, and the two calibrated thresholds. Regenerate it with
 | Metric | Value |
 |---|---|
 | Known-class accuracy (filing-level GroupKFold) | 99.4% |
-| Others rejection — per-page | 82.1% |
+| Others rejection — per-page | 78.0% |
 | Others rejection — per-filing (mean) | 87.8% |
 
 A structural-feature ablation found the structural branch net-negative on both
 known accuracy and Others rejection, so `USE_STRUCTURE` is locked to `False`.
 Per-class results, the ablation table, the calibration discipline (no tuning to
 `Others`), and the failure cases are in the Evaluation section below.
+
+## Filing-level detector (dormant backstop)
+
+The classifier is page-level: TF-IDF (word + char n-grams) → class-weighted
+LogisticRegression → per-page label, with dual-signal abstention (confidence floor +
+cosine to 5-NN training docs, both at the 2.5th percentile of *known* validation) routing
+out-of-distribution pages to `unknown`. The four-class accuracy and the Others-rejection
+metric both live at this layer.
+
+A filing-level homogeneity detector sits downstream as a backstop for confident
+on-manifold false negatives — filings whose pages are confidently but wrongly classified
+Notes and slip past the per-page abstention floors. It regroups pages into filings by
+accession (input-side, from the filename — not recoverable from the classifier output),
+inspects only filings predicted 100% Notes, and flags any whose intra-filing homogeneity
+exceeds the legitimate-Notes ceiling `T = 0.447` (the max homogeneity over the known
+true-all-Notes filings, in the fixed v0.1.0 vector space). A flagged filing defers to
+review; deferral is the default action (the detector detects, it does not resolve).
+
+```mermaid
+flowchart TD
+  A[HTML page] --> B[TF-IDF: word + char n-grams]
+  B --> C[class-weighted LogReg]
+  C --> D["dual-signal abstention<br/>conf floor + cosine-5NN @ 2.5th pct"]
+  D --> L(["per-page label<br/>BS / CF / IS / Notes / unknown"])
+  L --> E["group by accession<br/>all-folder, input-side"]
+  E --> F{"predicted 100% Notes?"}
+  F -- "no: 181/181 Others" --> G([no flag])
+  F -- "yes: 0/181 Others strict" --> H{"homogeneity &gt; 0.447?"}
+  H -- no --> G
+  H -- "yes: 0 filings" --> I([defer / review])
+
+  classDef dormant fill:#f1efe8,stroke:#999,color:#5f5e5a;
+  class E,F,H,I dormant;
+```
+
+### With vs without the detector
+
+The detector operates at the filing level and fires zero times on this corpus, so it
+moves no metric. It cannot alter page-level labels (it is downstream of them), and with
+zero fires it alters no filing-level label either.
+
+| metric | scope | without detector | with detector | Δ |
+|---|---|---|---|---|
+| known-class accuracy | filing-level GroupKFold | 99.4% | 99.4% | 0 |
+| Others rejection | per-page (per-document) | 78.0% | 78.0% | 0 |
+| Others rejection | per-filing | 87.8% | 87.8% | 0 |
+| detector activity | known data | — | 0 fires (0 TP / 0 FP) | — |
+| detector activity | Others (181 filings) | — | 0 fires (0/181 conditioned strict; 1 lenient at h=0.153) | — |
+
+Known accuracy is GroupKFold-cross-validated (leak-free for knowns); the Others rows are a
+deployment-model forward pass (leak-free — Others is never trained on). Reproduce with
+`python scripts/eval_all.py <data_root>`.
+
+### Why it is dormant here
+
+The abstention layer absorbs Others pages before they can form a unanimous Notes vote, so
+the conditioning gate almost never opens at filing scope: across 181 Others filings, 0
+condition strictly and 1 leniently. The named pathological filing `18929978` is the clean
+illustration — 131/138 of its pages take argmax Notes (it is Notes-shaped to the model,
+exactly the case the detector targets), but 60/135 of its Others pages abstain and its 3
+known pages predict their true class, so it never reaches the geometry layer. Three layers;
+the first one holds.
+
+This is a characterized null, not an unmeasured gap, and it is consistent with a correctly
+placed detector that this corpus's structure never exercises — see `docs/phase0.md`,
+`docs/phase1.md`, `docs/phase2.md`, and `detector-spec.md`. The comparison is also
+scope-asymmetric: the conditioned-Others homogeneities are computed over full all-folder
+filings, while `T` was set on censored Notes-only fragments, so a non-fire carries no
+negative evidence about the detector.
+
+### Known limitation this does not address
+
+The binding deliverable gap is per-page Others rejection (78.0% < 85%, concentrated in but
+not solely `18929978`'s Notes-predicted Others pages). The filing-level detector does not
+touch the per-page metric; closing it is page-layer work, tracked separately.
 
 ## Evaluation
 
@@ -190,7 +265,7 @@ attraction, consistent with Notes being the broadest class.
 
 | Metric | Rate |
 |---|---|
-| Per-page rejection | 82.1% |
+| Per-page rejection | 78.0% |
 | Per-filing rejection (mean over filings) | 87.8% |
 
 Per-page rejection is **below the 85% target on the provided set**; it is

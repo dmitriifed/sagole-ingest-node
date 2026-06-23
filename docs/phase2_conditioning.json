@@ -1,0 +1,4101 @@
+{
+  "18362675": {
+    "argmax_dist": {
+      "Income Statement": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "others"
+    ],
+    "label_dist": {
+      "unknown": 1
+    },
+    "n": 1,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 0
+  },
+  "18380714": {
+    "argmax_dist": {
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "others"
+    ],
+    "label_dist": {
+      "unknown": 1
+    },
+    "n": 1,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 0
+  },
+  "18391125": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Notes": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 1,
+    "n_other_known": 1
+  },
+  "18442877": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 9
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "unknown": 9
+    },
+    "n": 10,
+    "n_abstain": 9,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18445487": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18448274": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 2
+    },
+    "n": 5,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18448275": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 6
+    },
+    "n": 10,
+    "n_abstain": 6,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18456477": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18460640": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "unknown": 5
+    },
+    "n": 9,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18460658": {
+    "argmax_dist": {
+      "Balance Sheets": 4,
+      "Cash Flow": 2,
+      "Income Statement": 18,
+      "Notes": 69
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "cash_flow",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 4,
+      "Cash Flow": 1,
+      "Income Statement": 15,
+      "Notes": 5,
+      "unknown": 68
+    },
+    "n": 93,
+    "n_abstain": 68,
+    "n_notes_label": 5,
+    "n_other_known": 20
+  },
+  "18470879": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18475343": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 14
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 2,
+      "unknown": 12
+    },
+    "n": 18,
+    "n_abstain": 12,
+    "n_notes_label": 2,
+    "n_other_known": 4
+  },
+  "18475346": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 1
+    },
+    "n": 6,
+    "n_abstain": 1,
+    "n_notes_label": 1,
+    "n_other_known": 4
+  },
+  "18475349": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 2
+    },
+    "n": 5,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18475351": {
+    "argmax_dist": {
+      "Income Statement": 2,
+      "Notes": 9
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 2,
+      "unknown": 9
+    },
+    "n": 11,
+    "n_abstain": 9,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18492988": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 1,
+      "unknown": 4
+    },
+    "n": 10,
+    "n_abstain": 4,
+    "n_notes_label": 1,
+    "n_other_known": 5
+  },
+  "18492995": {
+    "argmax_dist": {
+      "Balance Sheets": 3,
+      "Income Statement": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 3,
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 8,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18506923": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "unknown": 2
+    },
+    "n": 6,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18506937": {
+    "argmax_dist": {
+      "Balance Sheets": 3,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 3,
+      "Income Statement": 2,
+      "unknown": 1
+    },
+    "n": 6,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18512677": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "unknown": 1
+    },
+    "n": 7,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 6
+  },
+  "18526534": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 5,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "unknown": 5
+    },
+    "n": 10,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18537020": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 1,
+      "unknown": 6
+    },
+    "n": 12,
+    "n_abstain": 6,
+    "n_notes_label": 1,
+    "n_other_known": 5
+  },
+  "18540974": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 1
+    },
+    "n": 5,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18540991": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 5
+    },
+    "n": 8,
+    "n_abstain": 5,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18541007": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18543527": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 9
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3,
+      "unknown": 6
+    },
+    "n": 11,
+    "n_abstain": 6,
+    "n_notes_label": 3,
+    "n_other_known": 2
+  },
+  "18551751": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "unknown": 2
+    },
+    "n": 7,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18563939": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Cash Flow": 3,
+      "Income Statement": 1,
+      "Notes": 52
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "cash_flow",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Cash Flow": 3,
+      "Notes": 26,
+      "unknown": 27
+    },
+    "n": 58,
+    "n_abstain": 27,
+    "n_notes_label": 26,
+    "n_other_known": 5
+  },
+  "18567415": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18567418": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "unknown": 1
+    },
+    "n": 6,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18567421": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18567441": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "n": 4,
+    "n_abstain": 0,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18582935": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18582946": {
+    "argmax_dist": {
+      "Income Statement": 3,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 5
+    },
+    "n": 6,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18582949": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 2,
+      "unknown": 4
+    },
+    "n": 10,
+    "n_abstain": 4,
+    "n_notes_label": 2,
+    "n_other_known": 4
+  },
+  "18582961": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 5
+    },
+    "n": 9,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18583089": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 2
+    },
+    "n": 6,
+    "n_abstain": 2,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18586104": {
+    "argmax_dist": {
+      "Income Statement": 3,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 2,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18586111": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 4,
+      "Notes": 21
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 24
+    },
+    "n": 26,
+    "n_abstain": 24,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18586124": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18589606": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 4,
+      "Notes": 7
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 8
+    },
+    "n": 12,
+    "n_abstain": 8,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18599581": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 4,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 5
+    },
+    "n": 8,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18599610": {
+    "argmax_dist": {
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18600402": {
+    "argmax_dist": {
+      "Income Statement": 2,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 2,
+      "Notes": 2,
+      "unknown": 3
+    },
+    "n": 7,
+    "n_abstain": 3,
+    "n_notes_label": 2,
+    "n_other_known": 2
+  },
+  "18601656": {
+    "argmax_dist": {
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18601660": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "unknown": 4
+    },
+    "n": 8,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18617139": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 2
+    },
+    "n": 6,
+    "n_abstain": 2,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18617140": {
+    "argmax_dist": {
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 2,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18619233": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 4,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18628294": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 6,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18628308": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 12
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 13
+    },
+    "n": 16,
+    "n_abstain": 13,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18628415": {
+    "argmax_dist": {
+      "Income Statement": 4,
+      "Notes": 7
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 3,
+      "unknown": 8
+    },
+    "n": 11,
+    "n_abstain": 8,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18631869": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "n": 2,
+    "n_abstain": 0,
+    "n_notes_label": 1,
+    "n_other_known": 1
+  },
+  "18646808": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 4
+    },
+    "n": 9,
+    "n_abstain": 4,
+    "n_notes_label": 1,
+    "n_other_known": 4
+  },
+  "18646812": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 7
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 7
+    },
+    "n": 12,
+    "n_abstain": 7,
+    "n_notes_label": 1,
+    "n_other_known": 4
+  },
+  "18646813": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "others"
+    ],
+    "label_dist": {
+      "unknown": 2
+    },
+    "n": 2,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 0
+  },
+  "18646816": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 5,
+      "Notes": 16
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "unknown": 18
+    },
+    "n": 23,
+    "n_abstain": 18,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18646822": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 4,
+      "Notes": 11
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "unknown": 12
+    },
+    "n": 16,
+    "n_abstain": 12,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18646824": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 8
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 8
+    },
+    "n": 11,
+    "n_abstain": 8,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18646833": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 8,
+      "Notes": 29
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 1,
+      "unknown": 33
+    },
+    "n": 38,
+    "n_abstain": 33,
+    "n_notes_label": 1,
+    "n_other_known": 4
+  },
+  "18648845": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 1
+    },
+    "n": 5,
+    "n_abstain": 1,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18666982": {
+    "argmax_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 2,
+      "Notes": 7
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 2,
+      "Notes": 2,
+      "unknown": 5
+    },
+    "n": 13,
+    "n_abstain": 5,
+    "n_notes_label": 2,
+    "n_other_known": 6
+  },
+  "18666988": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "unknown": 4
+    },
+    "n": 8,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18666996": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 8
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 2,
+      "unknown": 7
+    },
+    "n": 12,
+    "n_abstain": 7,
+    "n_notes_label": 2,
+    "n_other_known": 3
+  },
+  "18667015": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18667018": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18667050": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 6,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18667554": {
+    "argmax_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 2,
+      "unknown": 2
+    },
+    "n": 8,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 6
+  },
+  "18671329": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 2
+    },
+    "n": 5,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18676827": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 1,
+      "unknown": 6
+    },
+    "n": 12,
+    "n_abstain": 6,
+    "n_notes_label": 1,
+    "n_other_known": 5
+  },
+  "18679712": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18679721": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 5
+    },
+    "n": 9,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18679748": {
+    "argmax_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 3,
+      "Notes": 7
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 2,
+      "unknown": 8
+    },
+    "n": 14,
+    "n_abstain": 8,
+    "n_notes_label": 0,
+    "n_other_known": 6
+  },
+  "18683484": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 2,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18683488": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 1
+    },
+    "n": 5,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18683489": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18695080": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18708949": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "unknown": 2
+    },
+    "n": 2,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 0
+  },
+  "18720820": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "unknown": 1
+    },
+    "n": 2,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18722999": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 1
+    },
+    "n": 4,
+    "n_abstain": 1,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18723324": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 6,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18723339": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 7,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18723515": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "n": 3,
+    "n_abstain": 0,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18732938": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 3
+    },
+    "n": 6,
+    "n_abstain": 3,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18733007": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 3
+    },
+    "n": 9,
+    "n_abstain": 0,
+    "n_notes_label": 3,
+    "n_other_known": 6
+  },
+  "18756040": {
+    "argmax_dist": {
+      "Income Statement": 3,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 4
+    },
+    "n": 6,
+    "n_abstain": 4,
+    "n_notes_label": 1,
+    "n_other_known": 1
+  },
+  "18756043": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 5
+    },
+    "n": 7,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18756046": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 1
+    },
+    "n": 4,
+    "n_abstain": 1,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18756059": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 6,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18756063": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 4,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18756086": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 5
+    },
+    "n": 7,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18759700": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 10
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 10
+    },
+    "n": 12,
+    "n_abstain": 10,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18759708": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18759714": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 7,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18759747": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18759755": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 5
+    },
+    "n": 9,
+    "n_abstain": 5,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18761691": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 5
+    },
+    "n": 9,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18776679": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "unknown": 3
+    },
+    "n": 4,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18776682": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 31
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "unknown": 31
+    },
+    "n": 36,
+    "n_abstain": 31,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18779187": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 8
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 3,
+      "unknown": 5
+    },
+    "n": 11,
+    "n_abstain": 5,
+    "n_notes_label": 3,
+    "n_other_known": 3
+  },
+  "18779220": {
+    "argmax_dist": {
+      "Income Statement": 5,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 2,
+      "unknown": 5
+    },
+    "n": 7,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18779229": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "unknown": 1
+    },
+    "n": 6,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18779237": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18794437": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 4,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 9
+    },
+    "n": 11,
+    "n_abstain": 9,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18807973": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18808741": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18821430": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 4
+    },
+    "n": 8,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18821436": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18825353": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 3,
+      "unknown": 2
+    },
+    "n": 8,
+    "n_abstain": 2,
+    "n_notes_label": 3,
+    "n_other_known": 3
+  },
+  "18825389": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 4,
+      "unknown": 1
+    },
+    "n": 8,
+    "n_abstain": 1,
+    "n_notes_label": 4,
+    "n_other_known": 3
+  },
+  "18825453": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 3,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18828176": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 3,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18836203": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 6,
+      "Notes": 13
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 5,
+      "unknown": 14
+    },
+    "n": 20,
+    "n_abstain": 14,
+    "n_notes_label": 0,
+    "n_other_known": 6
+  },
+  "18836204": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 5
+    },
+    "n": 7,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18836207": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 2,
+      "unknown": 4
+    },
+    "n": 9,
+    "n_abstain": 4,
+    "n_notes_label": 2,
+    "n_other_known": 3
+  },
+  "18836224": {
+    "argmax_dist": {
+      "Income Statement": 2,
+      "Notes": 10
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 11
+    },
+    "n": 12,
+    "n_abstain": 11,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18837437": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 2
+    },
+    "n": 6,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18837492": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 7,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18837503": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "unknown": 1
+    },
+    "n": 5,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18841706": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 11
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 4,
+      "unknown": 7
+    },
+    "n": 14,
+    "n_abstain": 7,
+    "n_notes_label": 4,
+    "n_other_known": 3
+  },
+  "18849907": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "unknown": 5
+    },
+    "n": 6,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18849910": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 3
+    },
+    "n": 8,
+    "n_abstain": 3,
+    "n_notes_label": 1,
+    "n_other_known": 4
+  },
+  "18849919": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18849925": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 6,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18849952": {
+    "argmax_dist": {
+      "Income Statement": 2,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 1,
+    "n_other_known": 1
+  },
+  "18853005": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "unknown": 7
+    },
+    "n": 12,
+    "n_abstain": 7,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18853011": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18853015": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 6
+    },
+    "n": 8,
+    "n_abstain": 6,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18853017": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 6,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18853061": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 6,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18853062": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "unknown": 1
+    },
+    "n": 6,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 5
+  },
+  "18853095": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 10
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 9
+    },
+    "n": 13,
+    "n_abstain": 9,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18865129": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "unknown": 3
+    },
+    "n": 4,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18868707": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 5
+    },
+    "n": 8,
+    "n_abstain": 5,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18870963": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 2,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18880732": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2,
+      "unknown": 4
+    },
+    "n": 8,
+    "n_abstain": 4,
+    "n_notes_label": 2,
+    "n_other_known": 2
+  },
+  "18880871": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 4
+    },
+    "n": 7,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18880930": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 4,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 7
+    },
+    "n": 10,
+    "n_abstain": 7,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18880984": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 4
+    },
+    "n": 8,
+    "n_abstain": 4,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18881095": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18882293": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18889326": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 5,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18889332": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 5
+    },
+    "n": 7,
+    "n_abstain": 5,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18889340": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "n": 3,
+    "n_abstain": 0,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18889392": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 1
+    },
+    "n": 5,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18889406": {
+    "argmax_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 5,
+      "Notes": 7
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 4,
+      "Notes": 3,
+      "unknown": 5
+    },
+    "n": 16,
+    "n_abstain": 5,
+    "n_notes_label": 3,
+    "n_other_known": 8
+  },
+  "18889411": {
+    "argmax_dist": {
+      "Income Statement": 3,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 2,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18889450": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "unknown": 3
+    },
+    "n": 4,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18889499": {
+    "argmax_dist": {
+      "Notes": 5
+    },
+    "conditioned_lenient": true,
+    "conditioned_strict": false,
+    "folders": [
+      "others"
+    ],
+    "label_dist": {
+      "Notes": 3,
+      "unknown": 2
+    },
+    "n": 5,
+    "n_abstain": 2,
+    "n_notes_label": 3,
+    "n_other_known": 0
+  },
+  "18889510": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 6,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18889522": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18889570": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 6,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18902087": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 5,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18914978": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 5
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 1,
+      "unknown": 5
+    },
+    "n": 11,
+    "n_abstain": 5,
+    "n_notes_label": 1,
+    "n_other_known": 5
+  },
+  "18917236": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 7,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18917281": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 7
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2,
+      "unknown": 6
+    },
+    "n": 10,
+    "n_abstain": 6,
+    "n_notes_label": 2,
+    "n_other_known": 2
+  },
+  "18917547": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Notes": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 1,
+    "n_other_known": 1
+  },
+  "18924813": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 3,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18926895": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 2,
+      "unknown": 2
+    },
+    "n": 8,
+    "n_abstain": 2,
+    "n_notes_label": 2,
+    "n_other_known": 4
+  },
+  "18929978": {
+    "argmax_dist": {
+      "Balance Sheets": 4,
+      "Income Statement": 3,
+      "Notes": 131
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 1,
+      "Notes": 75,
+      "unknown": 60
+    },
+    "n": 138,
+    "n_abstain": 60,
+    "n_notes_label": 75,
+    "n_other_known": 3
+  },
+  "18931924": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1,
+      "unknown": 3
+    },
+    "n": 7,
+    "n_abstain": 3,
+    "n_notes_label": 1,
+    "n_other_known": 3
+  },
+  "18932027": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 6,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18932075": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 3
+    },
+    "n": 5,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18932217": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 4
+    },
+    "n": 7,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18932246": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 1
+    },
+    "n": 4,
+    "n_abstain": 1,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18932321": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 4,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18944587": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 4
+    },
+    "n": 7,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18944623": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "unknown": 4
+    },
+    "n": 5,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 1
+  },
+  "18944710": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 4
+    },
+    "n": 8,
+    "n_abstain": 4,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18949758": {
+    "argmax_dist": {
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 1,
+    "n_other_known": 1
+  },
+  "18949908": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1,
+      "unknown": 3
+    },
+    "n": 6,
+    "n_abstain": 3,
+    "n_notes_label": 1,
+    "n_other_known": 2
+  },
+  "18949961": {
+    "argmax_dist": {
+      "Balance Sheets": 3,
+      "Income Statement": 1,
+      "Notes": 2
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 3,
+      "Income Statement": 1,
+      "unknown": 2
+    },
+    "n": 6,
+    "n_abstain": 2,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  },
+  "18950043": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 1,
+      "unknown": 1
+    },
+    "n": 3,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 2
+  },
+  "18950248": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 3,
+      "Notes": 3,
+      "unknown": 1
+    },
+    "n": 9,
+    "n_abstain": 1,
+    "n_notes_label": 3,
+    "n_other_known": 5
+  },
+  "18950392": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 6,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 7
+    },
+    "n": 10,
+    "n_abstain": 7,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18950422": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 4
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 3,
+      "Notes": 2,
+      "unknown": 2
+    },
+    "n": 8,
+    "n_abstain": 2,
+    "n_notes_label": 2,
+    "n_other_known": 4
+  },
+  "18950649": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 1
+    },
+    "n": 4,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "18950690": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 6
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 2,
+      "unknown": 4
+    },
+    "n": 9,
+    "n_abstain": 4,
+    "n_notes_label": 2,
+    "n_other_known": 3
+  },
+  "18964857": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 8
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 4,
+      "Notes": 2,
+      "unknown": 6
+    },
+    "n": 14,
+    "n_abstain": 6,
+    "n_notes_label": 2,
+    "n_other_known": 6
+  },
+  "18964858": {
+    "argmax_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "Notes": 3
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 1,
+      "Income Statement": 2,
+      "unknown": 3
+    },
+    "n": 6,
+    "n_abstain": 3,
+    "n_notes_label": 0,
+    "n_other_known": 3
+  },
+  "19213523": {
+    "argmax_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "Notes": 1
+    },
+    "conditioned_lenient": false,
+    "conditioned_strict": false,
+    "folders": [
+      "balance_sheet",
+      "income_statement",
+      "others"
+    ],
+    "label_dist": {
+      "Balance Sheets": 2,
+      "Income Statement": 2,
+      "unknown": 1
+    },
+    "n": 5,
+    "n_abstain": 1,
+    "n_notes_label": 0,
+    "n_other_known": 4
+  }
+}

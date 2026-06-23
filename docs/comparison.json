@@ -1,0 +1,21 @@
+{
+  "detector_fires": {
+    "known": 0,
+    "others": 0
+  },
+  "known_accuracy": {
+    "delta": 0.0,
+    "with": 0.994,
+    "without": 0.994
+  },
+  "others_reject_perfiling": {
+    "delta": 0.0,
+    "with": 0.878,
+    "without": 0.878
+  },
+  "others_reject_perpage": {
+    "delta": 0.0,
+    "with": 0.78,
+    "without": 0.78
+  }
+}
